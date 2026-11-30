@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Опитування — AutoDrive</title><link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header"><nav class="navbar container" aria-label="Навігація">
+<a class="logo" href="../index.html">Auto<span>Drive</span></a>
+<div class="nav-links"><a href="../index.html">На головну</a><a href="login.html">Авторизація</a></div>
+</nav></header>
+<main>
+<div class="page-hero container">
+<h1>Опитування користувачів</h1>
+<p>Форма демонструє різні елементи HTML: текстові поля, список, перемикачі, прапорці та кнопки.</p>
+</div>
+<section>
+<div class="form-wrap">
+<form action="#" method="post">
+<div class="form-grid">
+<div class="field"><label for="login">Логін</label><input id="login" name="login" type="text" placeholder="Ваш логін" required></div>
+<div class="field"><label for="email">Електронна пошта</label><input id="email" name="email" type="email" placeholder="name@example.com" required></div>
+<div class="field full"><label for="comment">Ваше повідомлення</label><textarea id="comment" name="comment" placeholder="Розкажіть про свої автомобільні вподобання..." required></textarea></div>
+
+<div class="field full">
+<label for="brand">Улюблений бренд</label>
+<select id="brand" name="brand">
+<option value="bmw" selected>BMW</option><option value="audi">Audi</option><option value="mercedes">Mercedes-Benz</option><option value="toyota">Toyota</option><option value="porsche">Porsche</option>
+</select>
+</div>
+
+<fieldset class="field full">
+<legend>Тип кузова</legend>
+<div class="options">
+<label class="option"><input type="radio" name="body" value="sedan" checked> Седан</label>
+<label class="option"><input type="radio" name="body" value="hatchback"> Хетчбек</label>
+<label class="option"><input type="radio" name="body" value="coupe"> Купе</label>
+<label class="option"><input type="radio" name="body" value="suv"> SUV</label>
+</div>
+</fieldset>
+
+<fieldset class="field full">
+<legend>Тип пального</legend>
+<div class="options">
+<label class="option"><input type="radio" name="fuel" value="petrol" checked> Бензин</label>
+<label class="option"><input type="radio" name="fuel" value="diesel"> Дизель</label>
+<label class="option"><input type="radio" name="fuel" value="hybrid"> Гібрид</label>
+<label class="option"><input type="radio" name="fuel" value="electric"> Електро</label>
+</div>
+</fieldset>
+
+<fieldset class="field full">
+<legend>Що для вас важливо?</legend>
+<div class="options">
+<label class="option"><input type="checkbox" name="features" value="power"> Потужність</label>
+<label class="option"><input type="checkbox" name="features" value="comfort"> Комфорт</label>
+<label class="option"><input type="checkbox" name="features" value="economy"> Економічність</label>
+<label class="option"><input type="checkbox" name="features" value="design"> Дизайн</label>
+</div>
+</fieldset>
+</div>
+<div class="actions"><button class="btn btn-primary" type="submit">Відправити дані</button><button class="btn btn-secondary" type="reset">Очистити дані</button></div>
+</form>
+</div>
+</section>
+</main>
+</body>
+</html>

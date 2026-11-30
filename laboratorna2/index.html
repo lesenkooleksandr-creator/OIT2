@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AutoRio ">
+  <title>AutoDrive — автомобілі та технології</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Головна навігація">
+    <a class="logo" href="index.html">Auto<span>Rio</span></a>
+    <div class="nav-links">
+      <a href="#cars">Автомобілі</a>
+      <a href="#news">Новини</a>
+      <a href="#feedback">Зворотний зв'язок</a>
+      <a href="pages/survey.html">Опитування</a>
+      <a href="pages/login.html">Увійти</a>
+      <a class="btn btn-primary" href="pages/register.html">Реєстрація</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div>
+      <h1 id="hero-title">AutoRio</h1>
+      <div class="actions">
+        <a class="btn btn-primary" href="#cars">Переглянути каталог</a>
+        <a class="btn btn-secondary" href="pages/survey.html">Пройти опитування</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Статистика проєкту">
+      <strong>6+</strong>
+      <span>автомобілів у демонстраційному каталозі</span>
+      <hr>
+      <strong>3</strong>
+      <span>типи форм для взаємодії з користувачем</span>
+    </aside>
+  </div>
+</section>
+
+<section id="cars" aria-labelledby="cars-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="cars-title">Популярні автомобілі</h2>
+    </div>
+    <div class="search-box" role="search">
+      <label for="site-search" class="sr-only">Пошук автомобіля</label>
+      <input id="site-search" type="search" placeholder="Пошук за назвою автомобіля">
+      <button class="btn btn-primary" type="button" onclick="filterCars()">Знайти</button>
+    </div>
+    <div class="cards" id="car-list" style="margin-top:20px">
+      <article class="card car-item" data-name="BMW M5">
+        <img src="images/bmw.jpg" alt="BMW M5">
+        <div class="card-body"><span class="tag">Sedan</span><h3>BMW M5</h3><p>Спортивний бізнес-седан із потужним двигуном.</p></div>
+      </article>
+      <article class="card car-item" data-name="Volkswagen Golf GTI">
+        <img src="images/golf.jpg" alt="Volkswagen Golf GTI">
+        <div class="card-body"><span class="tag">Hatchback</span><h3>Golf GTI</h3><p>Компактний автомобіль із спортивним характером.</p></div>
+      </article>
+      <article class="card car-item" data-name="Toyota Supra">
+        <img src="images/supra.jpg" alt="Toyota Supra">
+        <div class="card-body"><span class="tag">Coupe</span><h3>Toyota Supra</h3><p>Купе, орієнтоване на динаміку та керованість.</p></div>
+      </article>
+      <article class="card car-item" data-name="Porsche 911">
+        <img src="images/porshe.jpg" alt="Porsche 911">
+        <div class="card-body"><span class="tag">Sports</span><h3>Porsche 911</h3><p>Класична спортивна модель із довгою історією.</p></div>
+      </article>
+      <article class="card car-item" data-name="Audi RS6">
+        <img src="images/audi.jpg" alt="Audi RS6">
+        <div class="card-body"><span class="tag">Wagon</span><h3>Audi RS6</h3><p>Практичний універсал із високою продуктивністю.</p></div>
+      </article>
+      <article class="card car-item" data-name="Ford Mustang">
+        <img src="images/mustang.jpg" alt="Ford Mustang">
+        <div class="card-body"><span class="tag">Muscle</span><h3>Ford Mustang</h3><p>Відоме американське спортивне купе.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="news-title">
+  <div class="container">
+    <div class="section-head"><h2 id="news-title">Новини та статті</h2></div>
+    <div class="news">
+      <article><time datetime="2026-09-20">20 вересня 2026</time><h3>Як розвиваються сучасні автомобілі</h3><p>Виробники активно впроваджують електрифікацію, системи допомоги водієві та цифрові інтерфейси.</p></article>
+      <article><time datetime="2026-09-17">17 вересня 2026</time><h3>Що важливо знати про автомобільні платформи</h3><p>Одна платформа може використовуватися для кількох моделей, що спрощує виробництво та обслуговування.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="feedback" aria-labelledby="feedback-title">
+  <div class="container">
+    <div class="section-head"><h2 id="feedback-title">Зворотний зв'язок</h2><p>Залиште повідомлення для команди проєкту.</p></div>
+    <div class="form-wrap">
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="field"><label for="name">Ім'я</label><input id="name" name="name" type="text" placeholder="Ваше ім'я" required></div>
+          <div class="field"><label for="email">Електронна пошта</label><input id="email" name="email" type="email" placeholder="name@example.com" required></div>
+          <div class="field full"><label for="message">Повідомлення</label><textarea id="message" name="message" placeholder="Напишіть ваше повідомлення..." required></textarea></div>
+        </div>
+        <div class="actions"><button class="btn btn-primary" type="submit">Надіслати</button><button class="btn btn-secondary" type="reset">Очистити</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="account-title">
+  <div class="container">
+    <div class="section-head"><h2 id="account-title">Особистий кабінет</h2><p>Для повної взаємодії можна створити обліковий запис.</p></div>
+    <div class="actions">
+      <a class="btn btn-primary" href="pages/login.html">Авторизація</a>
+      <a class="btn btn-secondary" href="pages/register.html">Створити акаунт</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><strong>AutoDrive</strong><br>Навчальний проєкт, ЛР №1</div>
+    <div><a href="pages/survey.html">Опитування</a> · <a href="docs/README.txt">Документація</a></div>
+  </div>
+</footer>
+
+<script>
+function filterCars() {
+  const query = document.getElementById('site-search').value.toLowerCase().trim();
+  document.querySelectorAll('.car-item').forEach(card => {
+    card.hidden = query && !card.dataset.name.toLowerCase().includes(query);
+  });
+}
+document.getElementById('site-search').addEventListener('input', filterCars);
+</script>
+</body>
+</html>
